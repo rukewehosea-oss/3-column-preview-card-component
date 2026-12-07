@@ -1,0 +1,79 @@
+body{
+background-color: hsla(0, 0%, 100%, 0.75);
+color: #ffffff;
+display: grid;
+place-items: center;
+min-height: 100vh;
+}
+
+.overalldiv{
+display: flex;
+}
+
+.first{
+background-color: hsl(31, 77%, 52%);
+width: 350px;
+height: auto;
+padding-top: 30px;
+padding-left: 50px;
+}
+
+.second{
+background-color: hsl(184, 100%, 22%);
+width: 350px;
+height: auto;
+color: white;
+padding-top: 30px;
+padding-left: 50px;
+}
+
+.third{
+background-color: hsl(179, 100%, 13%);
+width: 350px;
+height: 550px;
+padding-top: 30px;
+padding-left: 50px;
+}
+
+h2{
+font-family: "Big Shoulders";
+font-weight: 700;
+font-size: 46px;
+}
+
+p{
+font-family: "Lexend Deca", sans-serif;
+font-weight: 400;
+font-size: 18px;
+word-spacing: 5%;
+line-height: 1.8;
+}
+
+button{
+border-radius: 30px;
+transition: 0.3s;
+border: none;
+height: 40px;
+width: 130px;
+text-align:center;
+cursor: pointer;
+font-size: 14px;
+}
+
+button:hover{
+	background-color: hsla(75, 74%, 18%, 0.135);
+	cursor: pointer;
+}
+.button0{
+    color: hsl(31, 77%, 52%);
+    font-weight: bold;
+}
+
+.button1{
+    color: hsl(184, 100%, 22%);
+    font-weight: bold;
+}
+.button2{
+    color:hsl(184, 100%, 22%);
+    font-weight: bold;
+}
